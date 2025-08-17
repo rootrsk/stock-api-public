@@ -1,0 +1,52 @@
+# Python
+# Ignore Python 2/3 bytecode
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Virtual environment
+.venv/
+env/
+venv/
+/opt/venv/ # Common for some deployments
+
+# Distribution / packaging
+.Python
+build/
+dist/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+sdist/
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.tox/
+htmlcov/
+.nox/
+
+# Editors
+.vscode/ # VSCode settings (if not shared across team)
+.idea/    # IntelliJ / PyCharm
+*.sublime-project
+*.sublime-workspace
+.project
+.DS_Store # macOS files
+Thumbs.db # Windows files
+
+# Jupyter Notebook specific files
+.ipynb_checkpoints/ # Jupyter's checkpoint directories
+*.ipynb_checkpoints # Another common pattern for notebooks
+
+# Data and Logs
+*.log
+*.txt
+*.csv
+*.xlsx
+*.parquet
+*.feather
+*.pkl
+*.pickle
